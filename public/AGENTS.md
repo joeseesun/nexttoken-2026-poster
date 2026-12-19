@@ -1,7 +1,7 @@
 # public/
 > L2 | Parent: ../AGENTS.md
 
-index.html 保存海报编号、别名、默认链接和分享信息。
+index.html 保存海报编号、别名、默认链接和分享信息。上级 pack.py 读取预览链接核对原图。
 gallery.js 让当前版本同时决定原图、预览和压缩包。
 style.css 定义画廊列数、图片比例和对话框布局。
 xiaoyuzhou/ 和 site/ 按相同编号与署名保存原图。

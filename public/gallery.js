@@ -16,7 +16,7 @@ function selectEdition() {
   const podcast = channel === 'xiaoyuzhou'
   edition = podcast ? '小宇宙版' : '官网版'
   get('channel').textContent = podcast ? '扫码前往小宇宙订阅节目' : '扫码前往 Next Token 官网'
-  get('pack').href = 'packs/NextToken-2026-' + channel + '.zip'
+  get('pack').href = 'packs/NextToken-2026-' + channel + '.zip?v=' + cards.length
   for (const card of cards) {
     const id = card.id.slice(1)
     const name = card.querySelector('h2').textContent
